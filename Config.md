@@ -16,7 +16,7 @@ database: # sql database details
 config-interface: # GUI information
     title: BetterDexRewards # gui name
     height: 6 # gui height
-    fill-type: BLOCK # Fill style (BLOCK or ALTERNATING) (alternating requires two filler-items)
+    fill-type: BLOCK # Fill style (https://github.com/Pixelmon-Development/API/wiki/GUI-Settings)
     filler-items:
         one: # the background item
             type: minecraft:stained_glass_pane
